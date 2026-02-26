@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Contraseña y Datos</h1>
+    <button onclick="validaContraseña()">Valida contraseña</button>
+    <button onclick="validaDatos()">Valida Datos</button>
+    <script>
+        function validaContraseña(){
+            contra1 = prompt("Escribe la contraseña")
+            contra2 = prompt("Escribela de nuevo")
+            if (contra1 == contra2){
+                alert ("Contraseña correcta")
+            } else {
+                alert("Contraseña incorrecta")
+            }
+        }
+        function validaDatos(){
+            let sueldos = prompt("Cual es tu sueldo?")
+            let antiguedades = prompt("¿Cuál es tu antiguedad? (en años)")
+            let sueldo = Number(sueldo)
+            let antiguedad = Number(antiguedad)
+            let Aumento1 = sueldo + sueldo * 0.2
+            let Aumento2 = sueldo + sueldo * 0.05
+            if (sueldo < 500 && antiguedad >= 10){
+                alert("Se le otorga aumento de " + Aumento1 + "€")
+            }
+            if (sueldo < 500 && antiguedad < 10){
+                alert("Se le otorga aumento de " + Aumento2 + "€")
+            }
+            if (sueldo >= 500){
+                alert("Usted no puede recibir aumento, asi que su sueldo es " + sueldo + "€")
+            }
+        }
+    </script>
+</body>
+</html>
